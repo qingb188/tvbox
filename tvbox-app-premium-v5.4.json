@@ -1,5 +1,5 @@
 {
- "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qingb188/tvbox/main/merged-spider-v5.4.jar",
+ "spider": "https://qingb188.github.io/tvbox/merged-spider-v5.4.jar",
  "sites": [
   {
    "key": "Douban",
